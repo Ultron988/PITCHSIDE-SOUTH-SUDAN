@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/_espn-soccer/:path*",
+      "destination": "https://site.api.espn.com/apis/site/v2/sports/soccer/:path*"
+    },
+    {
+      "source": "/_espn-core/:path*",
+      "destination": "https://sports.core.api.espn.com/v2/sports/soccer/:path*"
+    }
+  ]
+}
